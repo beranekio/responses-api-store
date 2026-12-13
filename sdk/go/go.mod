@@ -3,7 +3,7 @@ module github.com/beranekio/responses-api-store/sdk/go
 go 1.26.0
 
 require (
-	google.golang.org/grpc v1.85.0
+	google.golang.org/grpc v1.85.1
 	google.golang.org/protobuf v1.36.12
 )
 
